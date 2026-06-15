@@ -22,6 +22,11 @@ function App() {
         <div className="form-box">
           <h1>Create account</h1>
           <p>For business, band or celebrity</p>
+          <div className="row">
+            <input type="name" placeholder="first name" />
+             <input type="name" placeholder=" last name" />
+
+          </div>
 
           <div className="row">
             <input type="email" placeholder="Email" />
