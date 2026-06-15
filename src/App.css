@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* LEFT */
+
+.left {
+  flex: 1;
+  background: #0d6efd;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+.left h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.phone-img {
+  width: 350px;
+}
+
+/* RIGHT */
+
+.right {
+  flex: 1;
+  background: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  width: 80%;
+  max-width: 500px;
+}
+
+.form-box h1 {
+  margin-bottom: 10px;
+  color: black;
+
+}
+
+.form-box p {
+  margin-bottom: 30px;
+  color: rgb(173, 156, 156);
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+
+}
+
+.row input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #947777;
+  border-radius: 5px;
+  background: #ffffff;
+}
+
+.create_button{
+  display: flex;
+
+}
+.create-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #0d6efd;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 12px; 
+
+}  
+.Google{
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #000000;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+
+}
+.gsign{
+  margin: auto;
+  margin-bottom: 6px;
+}
+.Google img {
+  width: 18px;
+  height: 18px;
+  margin-right: -25px;
+  margin-left: 35px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+
+}
+input[type="date"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+.login{
+  margin-left:160px;
+  margin-top: 30px;
+
+}
